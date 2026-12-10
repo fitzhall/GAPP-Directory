@@ -17,18 +17,29 @@ const AI_CRAWLERS = [
   'Bingbot',
 ]
 
+// '/*_rsc=' blocks Next.js background data files (URLs ending in ?_rsc=...).
+// Next preloads one for every link on screen, so when Googlebot renders a
+// county page with 150 provider cards it fetches 150 of them. In Search
+// Console crawl stats (Sep-Dec 2026) they were 60% of all Googlebot requests
+// and HTML pages only 17%, which left ~280 real pages waiting to be crawled.
+// They are not pages and the page renders without them.
+//
+// /claim/ is NOT blocked on purpose. Claim pages carry a noindex tag
+// (app/claim/layout.tsx), and Google can only read that tag if it may
+// crawl the page. Blocking them here left them stuck in the index as
+// "Indexed, though blocked by robots.txt" (Search Console, Dec 2026).
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       {
         userAgent: AI_CRAWLERS,
         allow: '/',
-        disallow: ['/admin/', '/api/', '/report/', '/claim/'],
+        disallow: ['/admin/', '/api/', '/report/', '/*_rsc='],
       },
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/admin/', '/api/', '/report/', '/claim/'],
+        disallow: ['/admin/', '/api/', '/report/', '/*_rsc='],
       },
     ],
     sitemap: 'https://www.georgiagapp.com/sitemap.xml',

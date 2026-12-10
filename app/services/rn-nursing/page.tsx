@@ -84,7 +84,6 @@ export default async function RNNursingPage() {
       <BreadcrumbSchema
         items={[
           { name: 'Home', url: 'https://www.georgiagapp.com' },
-          { name: 'Services', url: 'https://www.georgiagapp.com/services' },
           { name: 'RN Nursing', url: 'https://www.georgiagapp.com/services/rn-nursing' },
         ]}
       />

@@ -83,7 +83,6 @@ export default async function LPNServicesPage() {
       <BreadcrumbSchema
         items={[
           { name: 'Home', url: 'https://www.georgiagapp.com' },
-          { name: 'Services', url: 'https://www.georgiagapp.com/services' },
           { name: 'LPN Services', url: 'https://www.georgiagapp.com/services/lpn-services' },
         ]}
       />

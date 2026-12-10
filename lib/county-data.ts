@@ -1005,7 +1005,7 @@ export const COUNTY_REGIONS: Record<string, string[]> = {
   'taylor': ['crawford', 'bibb', 'talbot', 'schley', 'macon'],
   'telfair': ['dodge', 'laurens', 'wheeler', 'ben-hill', 'coffee'],
   'terrell': ['dougherty', 'lee', 'randolph', 'sumter', 'webster'],
-  'toombs': ['vidalia', 'tattnall', 'montgomery', 'appling', 'jeff-davis'],
+  'toombs': ['emanuel', 'tattnall', 'montgomery', 'appling', 'jeff-davis'],
   'towns': ['union', 'rabun', 'habersham', 'white'],
   'treutlen': ['laurens', 'emanuel', 'johnson', 'montgomery', 'wheeler'],
   'turner': ['tift', 'ben-hill', 'irwin', 'worth', 'crisp'],

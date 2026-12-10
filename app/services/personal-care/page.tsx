@@ -83,7 +83,6 @@ export default async function PersonalCarePage() {
       <BreadcrumbSchema
         items={[
           { name: 'Home', url: 'https://www.georgiagapp.com' },
-          { name: 'Services', url: 'https://www.georgiagapp.com/services' },
           { name: 'Personal Care', url: 'https://www.georgiagapp.com/services/personal-care' },
         ]}
       />
